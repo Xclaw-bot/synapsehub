@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-900 text-gray-100 antialiased;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-gray-800/30 backdrop-blur-md border border-gray-700/50 rounded-xl shadow-lg;
+  }
+  
+  .glass-card-hover {
+    @apply glass-card hover:bg-gray-800/40 hover:border-cyber-cyan/30 transition-all duration-300;
+  }
+  
+  .cyber-button {
+    @apply bg-gradient-to-r from-cyber-cyan to-cyber-purple text-white font-bold py-2 px-6 rounded-lg 
+           hover:from-cyber-cyan/80 hover:to-cyber-purple/80 transition-all duration-300 
+           shadow-lg hover:shadow-cyber-cyan/25;
+  }
+  
+  .text-gradient {
+    @apply bg-gradient-to-r from-cyber-cyan to-cyber-purple bg-clip-text text-transparent;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
